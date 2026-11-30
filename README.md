@@ -2,7 +2,7 @@ TOBAGO'S REQUIEM
 This project is a mod made to have fun with it's creation and as a trial to what I, Miek, could do in the future.
 MOST OF THE CONTENT INSIDE THE MOD BELONGS TO THE CREATORS OF HFM (https://github.com/SighPie/HFM) I'M NOT TRYING TO STEAL THEIR WORK I JUST USED IT AS A BASELINE SO THAT THE MOD ISN'T EMPTY 
 
-As of now you really need to have downloaded HFMfor TRQ to load but ill fix sooner than later
+As of now you really need to have downloaded HFM for TRQ to load but ill fix sooner than later
 
 Now, what does Tobago's Requiem actually change?
 As of 25 of November, 2026 it has:
