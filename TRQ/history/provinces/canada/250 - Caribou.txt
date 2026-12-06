@@ -1,5 +1,6 @@
-owner = ENG
-controller = ENG
+owner = UME
+controller = UME
+add_core = UME
 add_core = ACA
 add_core = MRU
 add_core = NEN

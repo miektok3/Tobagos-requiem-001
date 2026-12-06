@@ -41,7 +41,8 @@ colonial_policy = no_colonies
 
 set_country_flag = catholic_country
 set_country_flag = new_world_nation
-set_country_flag = unreleasable_country
+set_country_flag = franco_american
+
 
 ruling_party = QUE_conservative
 upper_house = {

@@ -1,0 +1,15 @@
+conquest_tiny;Conquer tiny nation;;;;;;;;;;;;x
+conquest_tiny_desc;Conquer a Country with more than 10k pops but less than 100k pops with less infamy;;;;;;;;;;;;x
+conquest_tiny_setup;Conquer a Country with more than 10k pops but less than 100k pops with less infamy;;;;;;;;;;;;x
+conquest_tiny_short;Annex country;;;;;;;;;;;;x
+WAR_CONQUEST_TINY_NAME;$FIRST$ Tiny conquest of $SECOND$ War;;;;;;;;;;;;x
+conquest_low;Conquer small nation;;;;;;;;;;;;x
+conquest_low_desc;Conquer a Country with more than 100k pops but less than 1M pops with less infamy;;;;;;;;;;;;x
+conquest_low_setup;Conquer a Country with more than 100k pops but less than 1M pops with less infamy;;;;;;;;;;;;x
+conquest_low_short;Annex country;;;;;;;;;;;;x
+WAR_CONQUEST_LOW_NAME;$FIRST$ small conquest of $SECOND$ War;;;;;;;;;;;;x
+conquest_minuscule;Conquer minuscule nation;;;;;;;;;;;;x
+conquest_minuscule_desc;Conquer a Country with less than 10k pops with little to no infamy;;;;;;;;;;;;x
+conquest_minuscule_setup;Conquer a Country with less than 10k pops with little to no infamy;;;;;;;;;;;;x
+conquest_minuscule_short;Annex country;;;;;;;;;;;;x
+WAR_CONQUEST_MINU_NAME;$FIRST$ Minuscule conquest of $SECOND$ War;;;;;;;;;;;;x

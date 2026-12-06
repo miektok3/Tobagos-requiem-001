@@ -1,5 +1,6 @@
-owner = USA
-controller = USA
+owner = UVA
+controller = UVA
+add_core = UVA
 add_core = USA
 trade_goods = tobacco
 terrain = richmond

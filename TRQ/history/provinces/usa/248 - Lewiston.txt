@@ -1,5 +1,6 @@
-owner = USA
-controller = USA
+owner = UME
+controller = UME
+add_core = UME
 add_core = USA
 add_core = NEN
 add_core = ACA

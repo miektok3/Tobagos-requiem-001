@@ -1,5 +1,6 @@
-owner = USA
-controller = USA
+owner = UAL
+controller = UAL
+add_core = UAL
 add_core = USA
 trade_goods = cotton
 life_rating = 35

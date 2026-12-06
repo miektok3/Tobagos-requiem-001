@@ -1,6 +1,7 @@
-owner = USA
-controller = USA
-add_core = USA
+owner = UPA
+controller = UPA
+add_core = UPA
+add_core = USA
 trade_goods = timber
 life_rating = 35
 

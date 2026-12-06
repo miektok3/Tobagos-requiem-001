@@ -1,0 +1,148 @@
+political_decisions = {
+	Claim_Louisiana = {
+		potential = {
+			has_country_flag = franco_american
+			NOT = { has_country_flag = big_louis }
+		}
+		allow = {
+			owns = 139
+			war = no
+			OR = {
+				war_policy = jingoism
+				war_policy = pro_military
+			}
+		}
+		effect = {
+			set_country_flag = big_louis
+			prestige = 15
+			badboy = 25
+			112 = {
+				add_core = THIS
+			}
+			106 = {
+				add_core = THIS
+			}
+			127 = {
+				add_core = THIS
+			}
+			126 = {
+				add_core = THIS
+			}
+			131 = {
+				add_core = THIS
+			}
+			130 = {
+				add_core = THIS
+			}
+			117 = {
+				add_core = THIS
+			}
+			119 = {
+				add_core = THIS
+			}
+			156 = {
+				add_core = THIS
+			}
+			155 = {
+				add_core = THIS
+			}
+			116 = {
+				add_core = THIS
+			}
+			113 = {
+				add_core = THIS
+			}
+			USA_144 = {
+				add_core = THIS
+			}
+			USA_148 = {
+				add_core = THIS
+			}
+			USA_151 = {
+				add_core = THIS
+			}
+			USA_124 = {
+				add_core = THIS
+			}
+			USA_121 = {
+				add_core = THIS
+			}
+			USA_139 = {
+				add_core = THIS
+			}
+
+			relation = {
+					who = USA
+					value = -100
+			}
+		}
+	}
+	unite_nen = {
+		potential = {
+			has_country_flag = micronen
+			NOT = { has_country_flag = unite_nen }
+		}
+		allow = {
+			owns = 247
+			owns = 241
+			owns = 246
+			owns = 248
+			owns = 242
+			war = no
+		}
+		effect = {
+			set_country_flag = unite_nen
+			prestige = 15
+			change_tag = NEN
+		}
+	}
+	usa_northern_cw = {
+		potential = {
+			has_country_flag = unite_nen
+			NOT = { has_country_flag = us_north_civilwar }
+		}
+		allow = {
+			owns = 247
+			owns = 241
+			owns = 246
+			owns = 248
+			owns = 242
+			state_n_government = 1			
+			war = no
+		}
+		effect = {
+			set_country_flag = us_north_civilwar
+
+			USA_247 = {
+				add_core = MAN
+			}
+			USA_243 = {
+				add_core = MAN
+			}
+			USA_232 = {
+				add_core = NEN
+			}
+
+			war = {
+				target = MAN
+				attacker_goal = { casus_belli = annex_core_country }
+				defender_goal = { casus_belli = annex_core_country }
+				call_ally = no
+			}
+		}
+	}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

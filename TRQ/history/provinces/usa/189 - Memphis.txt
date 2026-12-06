@@ -1,5 +1,6 @@
-owner = USA
-controller = USA
+owner = UTN
+controller = UTN
+add_core = UTN
 add_core = USA
 trade_goods = cotton
 life_rating = 35

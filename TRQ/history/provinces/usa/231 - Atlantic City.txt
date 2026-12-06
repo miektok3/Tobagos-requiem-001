@@ -1,6 +1,6 @@
-owner = USA
-
-controller = USA
+owner = UNJ
+controller = UNJ
+add_core = UNJ
 add_core = USA
 trade_goods = fish
 naval_base = 1

@@ -10,7 +10,6 @@ leader = {
 	background = school_of_defense
 }
 
-
 army = {
 	name = "Army of Texas"
 	location = 133

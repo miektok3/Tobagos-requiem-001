@@ -1,5 +1,6 @@
-owner = USA
-controller = USA
+owner = UGA
+controller = UGA
+add_core = UGA
 add_core = USA
 trade_goods = cotton
 life_rating = 35

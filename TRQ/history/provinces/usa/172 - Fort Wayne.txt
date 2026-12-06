@@ -1,5 +1,6 @@
-owner = USA
-controller = USA
+owner = UIN
+controller = UIN
+add_core = UIN
 add_core = USA
 trade_goods = timber
 life_rating = 35

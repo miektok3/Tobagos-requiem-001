@@ -105,6 +105,8 @@ nonstate_consciousness = 1
 schools = commerce_tech_school
 decision = USA_1836_setup
 
+country_event = 17776701
+
 oob = "USA_oob.txt"
 
 1838.1.1 = {

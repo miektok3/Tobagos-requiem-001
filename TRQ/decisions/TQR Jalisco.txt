@@ -289,7 +289,7 @@ political_decisions = {
 		}
 		effect = {
 			set_country_flag = new_gov_jls
-			country_event = 33124001
+			country_event = 33124002
 		}
 	}
 	New_culture_jls = {
@@ -303,7 +303,58 @@ political_decisions = {
 		}
 		effect = {
 			set_country_flag = new_culture_jls
-			country_event = 33124002
+			country_event = 33124001
+		}
+	}
+#I was debugging so i needed a quick way to get the flag	
+	set_flag_jalisco = {
+		potential = {
+			tag = JLS
+			NOT = { has_country_flag = jls_rej_mex }
+		}
+		allow = {
+			war = no
+		}
+		effect = {
+			set_country_flag = jls_rej_mex
+		}
+	}
+	jal_rem_mex_cores = {
+		potential = {
+			has_country_flag = jls_rej_mex
+			NOT = { has_country_flag = jls_remove_mex_cores }
+		}
+		allow = {
+			war = no
+			owns = 2138
+			owns = 2142			
+			revolution_n_counterrevolution = 1
+		}
+		effect = {
+			set_country_flag = jls_remove_mex_cores
+			2160 = {
+				remove_core = MEX
+			}
+			2158 = {
+				remove_core = MEX
+			}
+			MEX_2170 = {
+				remove_core = MEX
+			}
+			MEX_2138 = {
+				remove_core = MEX
+			}
+			MEX_2142 = {
+				remove_core = MEX
+			}
+			MEX_2151 = {
+				remove_core = MEX
+			}
+
+			relation = {
+					who = MEX
+					value = 50
+				}
 		}
 	}
 

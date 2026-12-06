@@ -7,6 +7,29 @@ REB 	= 	"countries/rebels.txt"
 TOB		=	"countries/Tobago.txt"
 PET		= 	"countries/Petoria.txt"
 JLS		=	"countries/Jalisco.txt"
+MAN	=	"countries/New York.txt"
+UVT		=	"countries/Vermont.txt"
+UNH	=	"countries/New Hampshire.txt" #y
+UME	=	"countries/Maine.txt" #y
+UMA	=	"countries/Massachusetts.txt" #y
+UCT		=	"countries/Connecticut.txt" #idk
+UNJ		=	"countries/New Jersey.txt" #y
+UPA		=	"countries/Pennsylvania.txt" #y
+UOH	=	"countries/Ohio.txt" #y
+UVA	=	"countries/Virginia.txt"
+NAF	=	"countries/New Africa.txt"				#New Africa instead of the Carolinas 
+UGA	=	"countries/Georgiast.txt"
+UFL		=	"countries/Florida.txt"
+UKY	=	"countries/Kentuky.txt"
+UTN	=	"countries/Tennessee.txt"
+UAL		=	"countries/Alabama.txt"
+UMS	=	"countries/Mississippi.txt"
+UMD	=	"countries/Maryland.txt"	
+UDE		=	"countries/Delaware.txt"
+UIN		=	"countries/Indiana.txt"
+UIL		=	"countries/Illinois.txt"
+
+
 
 ### NEW NATIONS MOD ###
 
@@ -19,7 +42,7 @@ EIC		="countries/East India Company.txt"
 UTI		="countries/Utility Tag.txt"
 OCC		="countries/Occitania.txt"
 ACA		="countries/Acadia.txt"
-VIC 	="countries/Nationalist France.txt"
+VIC 		="countries/Nationalist France.txt"
 BOR		="countries/The Kingdom of France.txt"
 
 ##HFM New Nations
@@ -578,7 +601,6 @@ ELS		="countries/El Salvador.txt"
 GUA		="countries/Guatemala.txt"
 HAI		="countries/Haiti.txt"
 HAW		="countries/Hawaii.txt"
-#MAN		="countries/Manhattan Commune.txt"
 MEX		="countries/Mexico.txt"
 MTC		="countries/Metis Confederacy.txt"
 HON		="countries/Honduras.txt"

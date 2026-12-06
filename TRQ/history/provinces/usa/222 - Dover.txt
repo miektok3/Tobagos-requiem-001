@@ -1,5 +1,6 @@
-owner = USA
-controller = USA
+owner = UDE
+controller = UDE
+add_core = UDE
 add_core = USA
 trade_goods = grain
 life_rating = 35

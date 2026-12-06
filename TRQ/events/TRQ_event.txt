@@ -7,9 +7,9 @@ country_event = {
 
     option = {
         name = "Jalisco is NOT Mexico"
-	primary_culture = jaliscan
+		primary_culture = jaliscan
         remove_accepted_culture = mexican
-	add_country_modifier = {
+		add_country_modifier = {
 			name = cultural_resurgence
 			duration = 3650
 		}
@@ -20,16 +20,21 @@ country_event = {
             consciousness = 6
             militancy = 6
         }
-        any_pop = {
-            limit = {
-            has_pop_culture = mexican
-            }
-            consciousness = 6
-            militancy = 6
-        }
-	MEX_2161 = { 
-		assimilate = yes 
-	}
+		
+		set_country_flag = jls_rej_mex
+		
+		MEX_2161 = { 
+			assimilate = yes 
+			add_province_modifier = {
+				name = emigration_boom
+				duration = 3650
+			}
+			add_province_modifier = {
+				name = baby_boom
+				duration = 3650
+			}
+
+		}
         ai_chance = {
             factor = 50
         }
@@ -72,7 +77,7 @@ country_event = {
         }
     }
 }
-
+}
 country_event = {
     id = 33124002
     title = "Jalisco's new government"
@@ -82,19 +87,18 @@ country_event = {
 
     option = {
         name = "The iron fist shall keep ruling"
-	primary_culture = jaliscan
-        remove_accepted_culture = mexican
 	add_country_modifier = {
 			name = fanatic_army
 			duration = 3650
-		}        
+		}
 	add_country_modifier = {
 			name = silver_age
 			duration = 3650
-		}        
-        any_pop = {
-            consciousness = 5
-            militancy = 5
+		}
+
+	any_pop = {
+	consciousness = 5
+	militancy = 5
         }
         ai_chance = {
             factor = 34
@@ -141,4 +145,53 @@ country_event = {
         }
     }
 }
+country_event = {
+    id = 17776701
+    title = "End of an Union"
+    desc = "EVTDESC17776701"
+    fire_only_once = yes
+    picture = jaliscoculture
 
+	trigger = {
+		tag = USA
+	}
+	
+	mean_time_to_happen = {
+	days = 1
+	}
+	
+    option = {
+        name = "The end of an era"
+		1887 = {
+			secede_province = USA
+		}		
+		241 = {
+			add_core = UCT
+			secede_province = UCT
+		}
+			change_tag_no_core_switch = UCT
+
+	}
+}
+country_event = {
+    id = 17776702
+    title = "Get lost USA"
+    desc = "wrong_country_us_lib"
+    fire_only_once = yes
+    picture = jaliscoculture
+
+	trigger = {
+		tag = USA
+	}
+	
+	mean_time_to_happen = {
+	days = 5
+	}
+	
+    option = {
+        name = "free liberia"
+		1887 = {
+			secede_province = LIB
+		}
+	}
+}

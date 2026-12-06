@@ -1,6 +1,8 @@
-owner = USA
-controller = USA
-add_core = USAtrade_goods = coal
+owner = UVA
+controller = UVA
+add_core = UVA
+add_core = USA
+trade_goods = coal
 life_rating = 35
 party_loyalty = {
 	ideology = conservative

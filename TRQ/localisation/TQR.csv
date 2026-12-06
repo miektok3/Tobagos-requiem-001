@@ -5,6 +5,48 @@ TOB_presidential_dictatorship;State of Tobago;;;;;;;;;;;;;x;;
 TOB_ADJ;Tobagist;;;;;;;;;;;;;x;;
 PET;Petoria;;;;;;;;;;;;;x;;
 PET_ADJ;Petorian;;;;;;;;;;;;;x;;
+UVT;Vermont;;;;;;;;;;;;;x;;
+UNH;New Hampshire;;;;;;;;;;;;;x;;
+UME;Maine;;;;;;;;;;;;;x;;
+UMA;Massachusetts;;;;;;;;;;;;;x;;
+UCT;Connecticut;;;;;;;;;;;;;x;;
+UNJ;New Jersey;;;;;;;;;;;;;x;;
+UPA;Penssylvania;;;;;;;;;;;;;x;;
+UOH;Ohio;;;;;;;;;;;;;x;;
+MAN;New York;;;;;;;;;;;;;x;;
+UVT_ADJ;Vermonter;;;;;;;;;;;;;x;;
+UNH_ADJ;New Hampshirite;;;;;;;;;;;;;x;;
+UME_ADJ;Mainer;;;;;;;;;;;;;x;;
+UMA_ADJ;Massachusettsan;;;;;;;;;;;;;x;;;;;;;;;;;;;;;x;;
+UCT_ADJ;Connecticuter;;;;;;;;;;;;;x;;
+UNJ_ADJ;New Jerseyan;;;;;;;;;;;;;x;;
+UPA_ADJ;Pennsylvanian;;;;;;;;;;;;;x;;
+UOH_ADJ;Ohioan;;;;;;;;;;;;;x;;
+MAN_ADJ;New Yorker;;;;;;;;;;;;;x;;
+UVA;Virginia;;;;;;;;;;;;;x;;
+NAF;New Africa;;;;;;;;;;;;;x;;
+UGA;Georgia;;;;;;;;;;;;;x;;
+UFL;Florida;;;;;;;;;;;;;x;;
+UKY;Kentucky;;;;;;;;;;;;;x;;
+UTN;Tennesse;;;;;;;;;;;;;x;;
+UAL;Alabama;;;;;;;;;;;;;x;;
+UMS;Mississippi;;;;;;;;;;;;;x;;
+UMD;Maryland;;;;;;;;;;;;;x;;
+UDE;Delaware;;;;;;;;;;;;;x;;
+UIN;Indiana;;;;;;;;;;;;;x;;
+UIL;Illinois;;;;;;;;;;;;;x;;
+UVA_ADJ;Virginian;;;;;;;;;;;;;x;;
+NAF_ADJ;New African;;;;;;;;;;;;;x;;
+UGA_ADJ;Georgian;;;;;;;;;;;;;x;;
+UFL_ADJ;Floridan;;;;;;;;;;;;;x;;
+UKY_ADJ;Kentuckian;;;;;;;;;;;;;x;;
+UTN_ADJ;Tennessean;;;;;;;;;;;;;x;;
+UAL_ADJ;Alabamian;;;;;;;;;;;;;x;;
+UMS_ADJ;Mississippian;;;;;;;;;;;;;x;;
+UMD_ADJ;Marylander;;;;;;;;;;;;;x;;
+UDE_ADJ;Delawarean;;;;;;;;;;;;;x;;
+UIN_ADJ;Hoosier;;;;;;;;;;;;;x;;
+UIL_ADJ;Illinoisan;;;;;;;;;;;;;x;;
 JLS;Jalisco;;;;;;;;;;;;;x;;
 JLS_ADJ;Jaliscean;;;;;;;;;;;;;x;;
 JLS_absolute_monarchy;Reino de Nueva Galicia;;;;;;;;;;;;;x;;
@@ -73,9 +115,11 @@ jls_cal_desc;We believe the American purchase of the Californian and New Mexico'
 jls_oregon_desc;We believe Jalisco has a divine destiny to controll all the land to the west of the great mountain ranges of north America, as such, the Oregon Territory shall be ours!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,
 jls_alaska_desc;To conclude our great destiny we shall expand to the northern territories colonized by the British and Russians to fulfill our destiny.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,
 Claim_back_jalisco_desc;The Jaliscean are delusionals who see themselves as different from the rest of Mexico. They have already played for a bit, now it is time to take them back where they belong.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,
-EVTDESC33124001;Jalisco declared it's own independence alongside Mexico, but just like Central America, and Yucatan, got integrated into the first Mexican Empire just to then declare another independence. We can not deny that Jaliscans and Mexicans are almost the same, but the landowners of our state have been funding for a National mythology and identity different from the Aztec based Mexico. Should we embrace individualism or should we remain as just more Mexicans?.;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x;;;;
+EVTDESC33124001;Jalisco declared it's own independence alongside Mexico, but just like Central America, and Yucatan, got integrated into the first Mexican Empire just to then declare another independence. We can not deny that Jaliscans and Mexicans are almost the same, but the landowners of our state have been funding research in order to create a National mythology and identity different from the Aztec based Mexico. Should we embrace individualism or should we remain as just more Mexicans?.;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x;;;;
 EVTDESC33124002;Jalisco has been in a dictatorship for as long as it has existed with power heavily centralized in Guadalajara and a massive lack of political rights. As such there has been propositions to change the political system, and with our dictator's health begining to decline it might be possible to convince him to abdicate in support for a new system. Between the propositions there are 2 main factions: Establish a constitutional monarchy with an European prince as it's ruler in order to receive protection from Mexican agression, and for the second option, the establishment of a liberal democracy. Though the oligarchy can pull some strings to keep the power within their circle...;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;x;;;;
 New_gov_jls_title;A new government for Jalisco;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,
 New_culture_jls_title;The Jaliscan culture;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,
 New_gov_jls_desc;The people are mad and the dictator is dying, we should choose a new way of government to ensure future stability (you can also keep the dictatorship if you want, don't worry);;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,
 New_culture_jls_desc;Most people inside Jalisco will tell you they are Mexican first, Jaliscan second, we should embrace a single identity that trully reflects the people of this great state.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,
+jal_rem_mex_cores_title;Treaty of friendship of Jalisco & Mexico;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,
+jal_rem_mex_cores_desc;Although the 2 countries have been at war ever since our independence we believe that we can move foward into being allies if we just put aside our differences, make Mexico acknowledge our claims, and beging greater cooperation between the 2 states of Mesoamerica.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,

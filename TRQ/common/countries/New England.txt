@@ -1,4 +1,4 @@
-color = { 166  224  85 }
+color = { 166  225  85 }
 graphical_culture = BritishGC
 
 party = {
