@@ -38,12 +38,6 @@ substate = {
 }
 
 #CAN / NZL / AST / MRU / NEW / RHO
-substate = {
-	first = ENG
-	second = CAN
-	start_date = 1815.1.1
-	end_date = 1936.1.1
-}
 
 substate = {
 	first = ENG
@@ -287,14 +281,6 @@ vassal = {
 substate = {
 	first = ENG
 	second = EIC
-	start_date = 1805.1.1
-	end_date = 1936.1.1
-}
-
-#Hudson Bay Company
-substate = {
-	first = ENG
-	second = RPL
 	start_date = 1805.1.1
 	end_date = 1936.1.1
 }
