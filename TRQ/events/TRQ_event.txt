@@ -42,7 +42,8 @@ country_event = {
 
     option = {
         name = "Mexicans and Jaliscans are brothers, not enemies"
-	add_country_modifier = {
+		set_country_flag = jls_bro_mex
+		add_country_modifier = {
 			name = national_confusion
 			duration = 3650
 		}
@@ -66,7 +67,8 @@ country_event = {
     }
     option = {
         name = "Jaliscan is a made up culture"
-	primary_culture = mexican
+		set_country_flag = jls_rej_jls		
+		primary_culture = mexican
         remove_accepted_culture = jaliscan
         any_pop = {
            MEX_2161 = { 
@@ -145,12 +147,13 @@ country_event = {
         }
     }
 }
+
 country_event = {
     id = 17776701
     title = "End of an Union"
     desc = "EVTDESC17776701"
     fire_only_once = yes
-    picture = jaliscoculture
+    picture = burnt_whitehouse
 
 	trigger = {
 		tag = USA
@@ -162,9 +165,6 @@ country_event = {
 	
     option = {
         name = "The end of an era"
-		1887 = {
-			secede_province = USA
-		}		
 		241 = {
 			add_core = UCT
 			secede_province = UCT
@@ -176,9 +176,9 @@ country_event = {
 country_event = {
     id = 17776702
     title = "Get lost USA"
-    desc = "wrong_country_us_lib"
+    desc = "EVTDESC17776702"
     fire_only_once = yes
-    picture = jaliscoculture
+    picture = burnt_whitehouse
 
 	trigger = {
 		tag = USA
@@ -195,12 +195,14 @@ country_event = {
 		}
 	}
 }
+
+
 country_event = {
     id = 33124003
     title = "Loss of Canada"
     desc = "EVTDESC33124003"
     fire_only_once = yes
-    picture = jaliscoculture
+    picture = CAN_map
 
 	trigger = {
 		tag = ENG
@@ -221,6 +223,10 @@ country_event = {
 	
     option = {
         name = "We'll take care of it later... maybe..."
+		diplomatic_influence = {
+			who = CAN
+			value = 200
+		}
 		end_war = CAN
 		CAN = {
 			inherit = RPL
@@ -232,7 +238,7 @@ country_event = {
     title = "How to win as Canada"
     desc = "If you manage to occupy New Westminster while keeping your capital out of British ocupation then in 1838 Britain will have an event that will surrender the hudson's bay company to you and end the war"
     fire_only_once = yes
-    picture = jaliscoculture
+    picture = CAN_map
 
 	trigger = {
 		tag = CAN
@@ -245,5 +251,26 @@ country_event = {
     option = {
         name = "Nice!"
 		treasury = 50000
+	}
+}
+
+country_event = {
+    id = 33124005
+    title = "How to win against Canada"
+    desc = "EVTDESC33124005"
+    fire_only_once = yes
+    picture = CAN_map
+
+	trigger = {
+		tag = ENG
+	}
+	
+	mean_time_to_happen = {
+	days = 1
+	}
+	
+    option = {
+        name = "Noted"
+		treasury = 50
 	}
 }
