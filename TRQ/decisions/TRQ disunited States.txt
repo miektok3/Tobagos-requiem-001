@@ -15,6 +15,7 @@ political_decisions = {
 		effect = {
 			set_country_flag = big_louis
 			prestige = 15
+			add_accepted_culture = cajun			
 			badboy = 25
 			112 = {
 				add_core = THIS

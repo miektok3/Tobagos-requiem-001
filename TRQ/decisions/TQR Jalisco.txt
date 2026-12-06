@@ -1,5 +1,6 @@
 political_decisions = {
 	Claim_La_Nueva_Galicia = {
+	    picture = JLS_flag
 		potential = {
 			tag = JLS
 			NOT = { has_country_flag = nuevagalicia01 }
@@ -32,6 +33,7 @@ political_decisions = {
 		}
 	}
 	jls_pacific = {
+		picture = JLS_flag
 		potential = {
 			tag = JLS
 			NOT = { has_country_flag = nuevagalicia02 }
@@ -61,6 +63,7 @@ political_decisions = {
 		}
 	}
 	jls_northwest = {
+	    picture = JLS_flag
 		potential = {
 			tag = JLS
 			NOT = { has_country_flag = jls_nw }
@@ -93,6 +96,7 @@ political_decisions = {
 		}
 	}
 	jls_cal = {
+	    picture = JLS_flag
 		potential = {
 			tag = JLS
 			NOT = { has_country_flag = jls_cal }
@@ -143,6 +147,7 @@ political_decisions = {
 		}
 	}
 	jls_oregon = {
+	    picture = JLS_flag
 		potential = {
 			tag = JLS
 			NOT = { has_country_flag = jls_oregon }
@@ -184,6 +189,7 @@ political_decisions = {
 		}
 	}
 	jls_alaska = {
+	    picture = JLS_flag
 		potential = {
 			tag = JLS
 			NOT = { has_country_flag = jls_alaska }
@@ -249,6 +255,7 @@ political_decisions = {
 	}
 
 	Claim_back_jalisco = {
+	    picture = JLS_flag
 		potential = {
 			tag = MEX
 			NOT = { has_country_flag = mex_jls }
@@ -278,6 +285,7 @@ political_decisions = {
 		}
 	}
 	New_gov_jls = {
+	    picture = JLS_flag
 		potential = {
 			tag = JLS
 			NOT = { has_country_flag = new_gov_jls }
@@ -304,19 +312,6 @@ political_decisions = {
 		effect = {
 			set_country_flag = new_culture_jls
 			country_event = 33124001
-		}
-	}
-#I was debugging so i needed a quick way to get the flag	
-	set_flag_jalisco = {
-		potential = {
-			tag = JLS
-			NOT = { has_country_flag = jls_rej_mex }
-		}
-		allow = {
-			war = no
-		}
-		effect = {
-			set_country_flag = jls_rej_mex
 		}
 	}
 	jal_rem_mex_cores = {
@@ -355,6 +350,70 @@ political_decisions = {
 					who = MEX
 					value = 50
 				}
+		}
+	}
+	jal_puppet_mex = {
+		potential = {
+			has_country_flag = jls_bro_mex
+			NOT = { has_country_flag = jls_pup_mex }
+		}
+		allow = {
+			war = no
+			owns = 2138
+			owns = 2142			
+			revolution_n_counterrevolution = 1
+		}
+		effect = {
+			set_country_flag = jls_pup_mex
+			add_casus_belli = {
+				target = MEX
+				type = make_puppet
+				months = 24
+			}
+
+			relation = {
+					who = MEX
+					value = -50
+				}
+		}
+	}
+	jal_conquer1_mex = {
+		potential = {
+			has_country_flag = jls_rej_jls
+			NOT = { has_country_flag = jls_cnq_mex }
+		}
+		allow = {
+			war = no
+			revolution_n_counterrevolution = 1
+		}
+		effect = {
+			set_country_flag = jls_cnq_mex
+			add_casus_belli = {
+				target = MEX
+				type = make_puppet
+				months = 24
+			}
+
+			relation = {
+					who = MEX
+					value = -50
+				}
+		}
+	}
+	jal_conquer2_mex = {
+		potential = {
+			has_country_flag = jls_cnq_mex
+			NOT = { has_country_flag = jls_cnq_mex2 }
+		}
+		allow = {
+			war = no
+			revolution_n_counterrevolution = 1
+		}
+		effect = {
+			set_country_flag = jls_cnq_mex2
+			inherit = MEX
+			change_tag = MEX
+			capital = 2166
 		}
 	}
 
