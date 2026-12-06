@@ -1,0 +1,95 @@
+army = {
+	name = "The Canadian Liberation Army"
+	
+	leader = {
+		name = "Jhon Canada"
+		type = land
+		date="1830.1.1"
+		personality = au_fait
+		background = poet
+		prestige = 0.9
+	}
+	
+	location = 57
+	regiment = {
+		name= "First Infantry"
+		type = infantry
+		home = 54
+	}
+	regiment = {
+		name= "Second Infantry"
+		type = infantry
+		home = 55
+	}
+
+	regiment = {
+		name= "Third Infantry"
+		type = infantry
+		home = 56
+	}
+	regiment = {
+		name= "Fourth Infantry"
+		type = infantry
+		home = 58
+	}
+
+	regiment = {
+		name= "Fifth Infantry"
+		type = infantry
+		home = 57
+	}
+
+	regiment = {
+		name= "Sixth Infantry"
+		type = infantry
+		home = 46
+	}
+	
+	regiment = {
+		name= "2re Division d'Hussard"
+		type = hussar
+		home = 65
+	}
+	
+	regiment = {
+		name= "1re Division d'Hussard"
+		type = hussar
+		home = 66
+	}
+	
+	regiment = {
+		name= "1.1 re Division d'Artillerie"
+		type = artillery
+		home = 58
+	}
+	
+	regiment = {
+		name= "2.1 re Division d'Artillerie"
+		type = artillery
+		home = 64
+	}
+	
+	regiment = {
+		name= "3.1 re Division d'Artillerie"
+		type = artillery
+		home = 67
+	}
+	
+	regiment = {
+		name= "4.1 re Division d'Artillerie"
+		type = artillery
+		home = 68
+	}
+	
+	regiment = {
+		name= "5.1 re Division d'Artillerie"
+		type = artillery
+		home = 72
+	}
+	
+	regiment = {
+		name= "6.1 re Division d'Artillerie"
+		type = artillery
+		home = 71
+	}
+}

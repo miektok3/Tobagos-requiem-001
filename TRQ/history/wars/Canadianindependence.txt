@@ -1,0 +1,30 @@
+name = "The Canadian war of independence"
+
+1835.12.31 = {
+	add_attacker = CAN
+	add_defender = RPL
+	add_defender = ENG
+	
+	# actor
+	# receiver
+	# casus_belli - cb type
+	# country - 3rd party
+	# state_province_id - target state capital
+	war_goal = {
+		casus_belli = conquest
+		actor = ENG
+		receiver = CAN
+	}
+	
+	war_goal = {
+		casus_belli = conquest
+		actor = CAN
+		receiver = RPL
+	}
+
+}
+
+1838.6.6 = {
+	rem_attacker = ENG
+	rem_defender = CAN
+}

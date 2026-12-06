@@ -1,5 +1,5 @@
 owner = RPL
-controller = RPL
+controller = CAN
 add_core = RPL
 add_core = MTC
 trade_goods = cattle

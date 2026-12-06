@@ -1,5 +1,5 @@
 owner = RPL
-controller = RPL
+controller = CAN
 add_core = RPL
 trade_goods = timber
 life_rating = 10
