@@ -28,6 +28,7 @@ UMD	=	"countries/Maryland.txt"
 UDE		=	"countries/Delaware.txt"
 UIN		=	"countries/Indiana.txt"
 UIL		=	"countries/Illinois.txt"
+JAN   	= 	"countries/JanMayen.txt"
 
 
 

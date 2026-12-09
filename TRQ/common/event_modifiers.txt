@@ -3276,3 +3276,25 @@ foreign_weapons_imported = {
 	icon = 9
 }
 
+###TRQ modifiers
+
+compact_utopia = {
+	rich_income_modifier = 0.25
+	middle_income_modifier = 0.1
+	poor_income_modifier = 0.05
+	administrative_efficiency_modifier = 0.8
+	tax_efficiency = 1
+	research_points_modifier = 3.0
+	education_efficiency_modifier = 1
+	mobilisation_size = 4
+	cb_generation_speed_modifier = -5
+	diplomatic_points_modifier = 0.5
+	population_growth = 0.002
+	mine_rgo_size = 1
+	farm_rgo_size = 1
+	mine_RGO_eff = 0.5
+	immigrant_attract = -0.25
+	
+	icon = 17
+}
+

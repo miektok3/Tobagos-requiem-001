@@ -230,6 +230,9 @@ country_event = {
 		end_war = CAN
 		CAN = {
 			inherit = RPL
+			country_event = {
+				id = 33124008
+			}
 		}
 	}
 }
@@ -272,5 +275,148 @@ country_event = {
     option = {
         name = "Noted"
 		treasury = 50
+	}
+}
+country_event = {
+    id = 33124006
+    title = "The Quebecois question"
+    desc = "EVTDESC33124006"
+    fire_only_once = yes
+    picture = CAN_map
+
+	trigger = {
+		tag = CAN
+		year = 1846
+	}
+	
+	mean_time_to_happen = {
+	days = 10
+	}
+	
+    option = {
+        name = "Quebec is Canada! (Civil war)"
+		release_vassal = QUE
+		QUE = {
+			add_country_modifier = {
+				name = baby_boom
+				duration = 730
+			}
+		}
+	}
+	
+	option = {
+        name = "Let the french be free"
+		release = QUE
+		release = ACA
+		QUE = {
+			add_country_modifier = {
+				name = baby_boom
+				duration = 730
+			}
+		}
+		ACA = {
+			add_country_modifier = {
+				name = baby_boom
+				duration = 730
+			}
+		}		
+	}
+	
+    option = {
+        name = "Canada is french! (Civil war)"
+		release_vassal = QUE
+		change_tag_no_core_switch = QUE
+		QUE = {
+			add_country_modifier = {
+				name = baby_boom
+				duration = 730
+			}
+		}		
+	}
+
+}
+country_event = {
+    id = 33124007
+    title = "The Canadian civil war"
+    desc = "EVTDESC33124007"
+    fire_only_once = yes
+    picture = CAN_map
+
+	trigger = {
+		tag = CAN
+		year = 1847
+		QUE = {
+			is_vassal = yes
+		}	
+	}
+	
+	mean_time_to_happen = {
+	days = 1
+	}
+	
+    option = {
+        name = "Quebec is Canada!"
+		release_vassal = QUE
+		war = {
+			target = QUE
+			attacker_goal = { casus_belli = conquest_any }
+			defender_goal = { casus_belli = status_quo }
+			call_ally = no
+		}
+	}
+}	
+
+country_event = {
+    id = 33124008
+    title = "A free Canada"
+    desc = "EVTDESC33124008"
+    fire_only_once = yes
+    picture = CAN_map
+		
+    option = {
+        name = "Free at last!"
+			add_country_modifier = {
+			name = baby_boom
+			duration = 365
+			}
+		}
+	}
+
+country_event = {
+    id = 33124009
+    title = "Canadian unification under Quebecois rule"
+    desc = "EVTDESC33124009"
+    fire_only_once = yes
+    picture = CAN_map
+
+	trigger = {
+		NOT = {
+			year = 1855
+		}
+		tag = QUE
+		QUE = {
+			exist = yes
+			war_with = CAN
+		}
+		CAN = {
+			exists = yes
+			NOT = {
+				any_owned_province = {
+					NOT = { controlled_by = THIS }
+				}
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+	days = 1
+	}
+	
+    option = {
+        name = "Canada was always meant to be french"
+		end_war = CAN
+		QUE = {
+			inherit = CAN
+		}
 	}
 }

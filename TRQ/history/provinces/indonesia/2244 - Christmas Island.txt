@@ -1,5 +1,7 @@
+owner = JAN
+controller = JAN
 trade_goods = fish
-life_rating = 15
+life_rating = 35
 terrain = coral_island
 1861.1.1 = {
 	owner = ENG

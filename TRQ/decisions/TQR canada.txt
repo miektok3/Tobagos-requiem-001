@@ -1,0 +1,242 @@
+political_decisions = {
+	que_acadia = {
+	    picture = vive_le_quebec
+		potential = {
+			tag = QUE
+			NOT = { has_country_flag = que_aca }
+		}
+		allow = {
+			nationalism_n_imperialism = 1			
+			war = no
+			OR = {
+				war_policy = jingoism
+				war_policy = pro_military
+			}
+		}
+		effect = {
+			set_country_flag = que_aca
+			prestige = 15
+			badboy = 5
+			ENG_68 = {
+				add_core = QUE
+			}
+
+			relation = {
+					who = CAN
+					value = -100
+			}
+		}
+	}
+	que_newfoundland = {
+	    picture = vive_le_quebec
+		potential = {
+			tag = QUE
+			NOT = { has_country_flag = que_newfnld }
+		}
+		allow = {
+			owns = 71
+			nationalism_n_imperialism = 1			
+			war = no
+			OR = {
+				war_policy = jingoism
+				war_policy = pro_military
+			}
+		}
+		effect = {
+			set_country_flag = que_newfnld
+			prestige = 10
+			badboy = 5
+			ENG_74 = {
+				add_core = QUE
+			}
+
+			relation = {
+					who = CAN
+					value = -100
+			}
+		}
+	}
+	
+	que_south_aca = {
+	    picture = vive_le_quebec
+		potential = {
+			tag = QUE
+			NOT = { has_country_flag = que_sud_aca }
+		}
+		allow = {
+			owns = 71
+			nationalism_n_imperialism = 1			
+			war = no
+			OR = {
+				war_policy = jingoism
+				war_policy = pro_military
+			}
+		}
+		effect = {
+			set_country_flag = que_sud_aca
+			prestige = 10
+			badboy = 5
+			USA_247 = {
+				add_core = QUE
+			}
+			relation = {
+					who = UNH
+					value = -100
+			}
+			relation = {
+					who = UME
+					value = -100
+			}
+			relation = {
+					who = UVT
+					value = -100
+			}
+		}
+	}
+	que_ont = {
+	    picture = vive_le_quebec
+		potential = {
+			tag = QUE
+			NOT = { has_country_flag = que_ont }
+		}
+		allow = {
+			owns = 247
+			revolution_n_counterrevolution = 1
+			war = no
+			OR = {
+				war_policy = jingoism
+				war_policy = pro_military
+			}
+		}
+		effect = {
+			set_country_flag = que_ont
+			prestige = 10
+			badboy = 5
+			CAN_46 = {
+				add_core = QUE
+			}
+
+			relation = {
+					who = CAN
+					value = -100
+			}
+		}
+	}
+	
+	que_midwst = {
+	    picture = vive_le_quebec
+		potential = {
+			tag = QUE
+			NOT = { has_country_flag = que_midwst }
+		}
+		allow = {
+			owns = 46
+			revolution_n_counterrevolution = 1
+			war = no
+			OR = {
+				war_policy = jingoism
+				war_policy = pro_military
+			}
+		}
+		effect = {
+			set_country_flag = que_midwst
+			prestige = 10
+			badboy = 20
+			USA_176 = {
+				add_core = QUE
+			}
+			USA_162 = {
+				add_core = QUE
+			}
+			USA_158 = {
+				add_core = QUE
+			}
+			USA_168 = {
+				add_core = QUE
+			}
+			USA_170 = {
+				add_core = QUE
+			}
+
+		}
+	}
+
+	compact_utopia = {
+		picture = vive_le_quebec
+		potential = {
+			NOT = { has_country_flag = 0thworld }		
+			OR = { 
+				tag = CAN
+				tag = NEN
+				tag = ACA
+				tag = QUE
+			}
+		}
+		allow = {
+			owns = 46
+			owns = 58
+			owns = 68
+			owns = 232
+			owns = 243
+			owns = 247			
+			war = no
+		}
+		effect = {
+			change_tag_no_core_switch = JAN 
+			CAN_46 = {
+				add_core = JAN
+				secede_province = JAN
+			}
+			CAN_58 = {
+				add_core = JAN
+				secede_province = JAN
+			}
+			ENG_68 = {
+				add_core = JAN
+				secede_province = JAN
+			}
+			USA_232 = {
+				add_core = JAN
+				secede_province = JAN
+			}
+			USA_243 = {
+				add_core = JAN
+				secede_province = JAN
+			}
+			USA_247 = {
+				add_core = JAN
+				secede_province = JAN
+			}
+			2244 = {
+				secede_province = NET
+			}	
+			add_accepted_culture = anglo_canadian
+			add_accepted_culture = french_canadian
+			add_accepted_culture = yankee
+			add_accepted_culture = british
+			
+			add_country_modifier = {
+				name = compact_utopia
+				duration = -1 
+			}
+		}
+	}
+		puppet_rpl = {
+		potential = {
+			tag = ENG
+			NOT = { has_country_flag = puppet_rpl }
+		}
+		allow = {
+			owns = 46
+		}
+		effect = {
+			set_country_flag = puppet_rpl
+			prestige = 10
+			badboy = 1
+			create_vassal = RPL
+		}
+	}
+
+
+
+}
